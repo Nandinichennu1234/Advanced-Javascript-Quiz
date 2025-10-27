@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced JavaScript Quiz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="icon quiz">Advanced JS Quiz</h1>
+        
+        <div id="user-info" class="profile-box" style="margin-bottom: 25px;">
+            <p style="font-size: 1.2em; font-weight: bold; border-bottom: 1px solid #ced4da; padding-bottom: 8px;">
+                Welcome, <span id="display-name">Guest</span>!
+            </p>
+            <div class="profile-info">
+                <p class="icon mail"><span id="profile-email"></span></p>
+                <p class="icon phone"><span id="profile-mobile"></span></p>
+                <p class="icon score">Highest Score: <span id="profile-score">0</span></p>
+            </div>
+        </div>
+
+        <div id="timer" style="font-size: 1.8em; color: #dc3545; margin-bottom: 20px;">
+            Time Left: 10:00
+        </div>
+        
+        <div id="quiz-container">
+            <h2 id="question-index">Question 1 of N</h2>
+            <div id="question-text">Loading question...</div>
+            <div id="options-container" class="options-grid">
+                </div>
+            <button id="next-btn">Next Question</button>
+            <button id="submit-btn" style="display:none;">Submit Quiz</button>
+            <p id="message" class="error"></p>
+        </div>
+        
+        <div id="result-container" style="display:none;">
+            <h2>Quiz Finished!</h2>
+            <p id="final-score" style="font-size: 1.5em; font-weight: bold;"></p>
+            <p id="high-score" style="font-size: 1.1em; color: #333;"></p>
+            
+            <button id="retry-btn" class="icon retry" style="margin-top: 25px; background-color: #28a745;">Retry Quiz</button>
+        </div>
+
+        <button id="logout-btn" style="margin-top: 20px;">Logout</button>
+    </div>
+    <script src="js/quiz.js"></script>
+</body>
+</html>
